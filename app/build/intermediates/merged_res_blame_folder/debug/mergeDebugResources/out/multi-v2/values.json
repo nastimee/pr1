@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.mytasks.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/res/values/colors.xml",
+                    "from": {
+                        "startLines": "8,11,4,6,5,1,2,3,9,7,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "309,433,150,228,188,16,57,103,354,267,392",
+                        "endColumns": "44,39,37,38,39,40,45,46,37,41,40",
+                        "endOffsets": "349,468,183,262,223,52,98,145,387,304,428"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,140,178,217,257,298,344,391,429,471",
+                        "endColumns": "44,39,37,38,39,40,45,46,37,41,40",
+                        "endOffsets": "95,135,173,212,252,293,339,386,424,466,507"
+                    }
+                },
+                {
+                    "source": "/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "1,14,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "16,835,503",
+                        "endLines": "8,18,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "497,1268,830"
+                    },
+                    "to": {
+                        "startLines": "13,21,26",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "512,998,1436",
+                        "endLines": "20,25,29",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "993,1431,1763"
+                    }
+                }
+            ]
+        }
+    ]
+}

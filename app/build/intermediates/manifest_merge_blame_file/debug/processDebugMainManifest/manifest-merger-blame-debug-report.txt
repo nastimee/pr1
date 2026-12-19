@@ -1,0 +1,41 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.mytasks"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:2:5-9:19
+12        android:debuggable="true"
+13        android:extractNativeLibs="false"
+14        android:label="Мои задачи"
+14-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:2:50-76
+15        android:testOnly="true"
+16        android:theme="@style/AppTheme"
+16-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:2:18-49
+17        android:usesCleartextTraffic="false" >
+17-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:2:77-113
+18        <activity
+18-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:3:9-8:20
+19            android:name="com.example.mytasks.MainActivity"
+19-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:3:19-47
+20            android:exported="true" >
+20-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:3:48-71
+21            <intent-filter>
+21-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:4:13-7:29
+22                <action android:name="android.intent.action.MAIN" />
+22-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:5:17-69
+22-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:5:25-66
+23
+24                <category android:name="android.intent.category.LAUNCHER" />
+24-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:6:17-77
+24-->/home/KHPK.RU/student/Рабочий стол/№1/task_app/app/src/main/AndroidManifest.xml:6:27-74
+25            </intent-filter>
+26        </activity>
+27    </application>
+28
+29</manifest>

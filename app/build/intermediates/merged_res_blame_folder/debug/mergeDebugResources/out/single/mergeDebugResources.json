@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.mytasks.app-debug-4:/layout_item_stat_urgent.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/layout/item_stat_urgent.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/drawable_bg_pill_selected.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/drawable/bg_pill_selected.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/drawable_bg_fab.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/drawable/bg_fab.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/drawable_bg_avatar.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/drawable_bg_card.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/drawable_bg_pill.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/layout_item_stat_total.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/layout/item_stat_total.xml"
+    },
+    {
+        "merged": "com.example.mytasks.app-debug-4:/layout_item_stat_done.xml.flat",
+        "source": "com.example.mytasks.app-main-6:/layout/item_stat_done.xml"
+    }
+]
